@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.venv/
+.cache/
+node_modules/
+*.log
+**/logs/
+/experiments/qwen4-35b-a3b/sglang-dual-rtx-5090/vendor/
+/experiments/qwen4-35b-a3b/sglang-dual-rtx-5090/models/
+/experiments/qwen4-35b-a3b/strata-single-rtx-5090/packages/
+/experiments/qwen4-35b-a3b/strata-single-rtx-5090/control/
+/experiments/qwen4-35b-a3b/strata-single-rtx-5090/engine/
+/experiments/qwen4-35b-a3b/strata-single-rtx-5090/model/
