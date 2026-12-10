@@ -11,3 +11,6 @@ node_modules/
 /experiments/qwen4-35b-a3b/strata-single-rtx-5090/control/
 /experiments/qwen4-35b-a3b/strata-single-rtx-5090/engine/
 /experiments/qwen4-35b-a3b/strata-single-rtx-5090/model/
+/experiments/qwen4-35b-a3b/sglang-single-rtx-pro-6000-bf16/vendor/
+/experiments/qwen4-35b-a3b/sglang-single-rtx-pro-6000-bf16/models/
+/experiments/qwen4-35b-a3b/sglang-single-rtx-pro-6000-bf16/.venv-download/

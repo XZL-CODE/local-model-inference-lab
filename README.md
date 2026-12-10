@@ -6,4 +6,4 @@
 
 ## 实验
 
-- [Qwen4-35B-A3B 双卡 SGLang 与单卡 Strata](experiments/qwen4-35b-a3b/README.md)
+- [Qwen4-35B-A3B：RTX 5090 量化部署与 RTX PRO 6000 单卡 BF16](experiments/qwen4-35b-a3b/README.md)
